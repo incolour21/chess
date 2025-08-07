@@ -20,7 +20,7 @@ This project aims to create software for an interactive chessboard powered by an
 2. **Software Setup:**  
    - Clone this repository:
      ```
-     git clone https://github.com/your-username/esp32-chessboard.git
+     git clone https://github.com/incolour21/esp32-chessboard.git
      ```
    - Open the project in your preferred IDE (e.g., VSCode with PlatformIO or Arduino IDE).
    - Install necessary dependencies (details coming soon).
